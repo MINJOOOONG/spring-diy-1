@@ -20,7 +20,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-@WebServlet("/")
+
 public class DispatcherServlet extends HttpServlet {
 
     private final Map<String, Controller> controllersMapping;
